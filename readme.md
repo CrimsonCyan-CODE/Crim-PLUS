@@ -120,10 +120,11 @@ Check the repository for available modules and updates.
 | Platform | Support |
 |---|---|
 | Windows | Supported |
-| Linux | Not currently supported |
-| macOS | Not currently supported |
+| Linux | Supported |
+| macOS | Supported |
+| Mobile? | Check out CrimIDE! |
 
-Crim+ is currently distributed for Windows.
+Crim+ is currently distributed for Windows, macOS and Linux.
 
 ---
 
