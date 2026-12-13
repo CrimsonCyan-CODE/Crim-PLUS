@@ -2,7 +2,7 @@
   <img src="crimgif.gif" alt="Crim+ Mascot - Crimson" width="220" />
 </p>
 
-<h1 align="center">Crim+ (v1.6.0)</h1>
+<h1 align="center">Crim+: Bringing easy code to the terminals.</h1>
 
 <p align="center">
   <strong>"Create scripts the way you think."</strong><br/>
