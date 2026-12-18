@@ -43,6 +43,26 @@
     "systemtools": {
       "version": "1.0",
       "url": "https://raw.githubusercontent.com/CrimsonCyan-CODE/Crim-PLUS/main/modules/systemtools.rose"
-    }
+    },
+     "toml": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/CrimsonCyan-CODE/Crim-PLUS/main/modules/toml.rose"
+    },
+    "xml": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/CrimsonCyan-CODE/Crim-PLUS/main/modules/xml.rose"
+    },
+    "sqlite": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/CrimsonCyan-CODE/Crim-PLUS/main/modules/sqlite.rose"
+    },
+    "zip": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/CrimsonCyan-CODE/Crim-PLUS/main/modules/zip.rose"
+    },
+    "yaml": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/CrimsonCyan-CODE/Crim-PLUS/main/modules/yaml.rose"
+    },
   }
 }
